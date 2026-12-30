@@ -158,6 +158,7 @@ client: it includes the previous chain.
 
 - [PSR evaluation (REQ-CS-007)](docs/PSR.md)
 - [Branching](docs/BRANCHING.md)
+- [GitHub Actions CI requirements](docs/GITHUB_CI.md)
 
 ## Tests and coverage
 

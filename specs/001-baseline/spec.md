@@ -2,8 +2,12 @@
 
 **Feature Branch**: `001-baseline`
 **Created**: 2026-11-16
-**Status**: Implemented (1.0.x)
+**Status**: Implemented (1.1.x)
 **Input**: Existing package `nowo-tech/transaction-contract` (Beacon spec 239, load readiness)
+
+Related docs: [spec-driven development](../../docs/SPEC-DRIVEN-DEVELOPMENT.md),
+[installation](../../docs/INSTALLATION.md), [usage](../../docs/USAGE.md), [configuration](../../docs/CONFIGURATION.md),
+[security](../../docs/SECURITY.md), [code inventory](code-inventory.md).
 
 ## Summary
 
@@ -46,6 +50,12 @@ constructor throws `InvalidArgumentException`.
 - **FR-FAIL-002**: `TransientStorageFailure::fromPrevious(Throwable, ?int)` keeps the storage error as the previous
   exception without copying its message.
 
+### Conflict types
+
+Defined in [spec 002](../002-conflict-types/spec.md) and part of this baseline: **FR-CONF-001** (`ConflictCode`),
+**FR-CONF-002** (`TransientFailureKind`), **FR-CONF-003** (`LockConflictExceptionInterface`), **FR-CONF-004**
+(`ConcurrencyConflict`) and **FR-CONF-005** (no import beyond PHP and this package).
+
 ### Runtime
 
 - **FR-WORKER-001**: No state: safe under FrankenPHP worker mode with the kernel kept alive; PHPStan FrankenPHP
@@ -53,7 +63,7 @@ constructor throws `InvalidArgumentException`.
 
 ## Success Criteria
 
-- **SC-001**: **2/2** files under `src/` mapped in [`code-inventory.md`](code-inventory.md).
+- **SC-001**: **6/6** files under `src/` mapped in [`code-inventory.md`](code-inventory.md).
 - **SC-002**: Line and method coverage of `src/` = 100% (CI gate).
 - **SC-003**: No `require` entry besides `php`.
 
@@ -67,5 +77,5 @@ constructor throws `InvalidArgumentException`.
 
 ```bash
 make release-check
-git ls-files src | wc -l   # 2
+git ls-files src | wc -l   # 6
 ```

@@ -56,7 +56,8 @@ Every element here is public API for packages released independently of this one
 
 - Conventional commit subjects (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`).
 - No AI co-author trailers of any kind (REQ-GIT-001). Run `make setup-hooks` before your first commit, and
-  `make check-no-cursor-coauthor` after the release commit and **before** `git push`.
+  `make check-no-cursor-coauthor` after the release commit and **before** `git push`. If the check or CI fails, run
+  `make strip-cursor-coauthor-from-history` (it rewrites local history), see [GitHub Actions CI](GITHUB_CI.md).
 - One topic per pull request, with the changelog entry in the same pull request.
 - `main` is protected: pull request plus green CI, no force-push, no deletion (REQ-GIT-002).
 
