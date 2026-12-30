@@ -3,7 +3,7 @@
 **Feature Branch**: `001-baseline`
 **Created**: 2026-11-16
 **Status**: Implemented (1.1.x)
-**Input**: Existing package `nowo-tech/transaction-contract` (Beacon spec 239, load readiness)
+**Input**: Existing package `nowo-tech/transaction-contract` (host application spec 239, load readiness)
 
 Related docs: [spec-driven development](../../docs/SPEC-DRIVEN-DEVELOPMENT.md),
 [installation](../../docs/INSTALLATION.md), [usage](../../docs/USAGE.md), [configuration](../../docs/CONFIGURATION.md),
