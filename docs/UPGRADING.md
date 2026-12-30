@@ -2,8 +2,19 @@
 
 ## Table of contents
 
+- [To 1.1.1](#to-111)
 - [To 1.1.0](#to-110)
 - [To 1.0.x](#to-10x)
+
+## To 1.1.1
+
+From **1.1.0**:
+
+```bash
+composer update nowo-tech/transaction-contract
+```
+
+No code change: the package can be installed on PHP 8.6.
 
 ## To 1.1.0
 
